@@ -200573,7 +200573,7 @@
       "4.4.1"
     ],
     "description": "This entity implements an AXI-Lite Slave Interface, which can be used to access registers and memory. On the user-side it provides a simple read/write/address/data interface.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -200767,7 +200767,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -200777,7 +200778,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a full AXI master. In contrast to olo_axi_master_simple, this entity can do unaligned transfers and it supports different width for the AXI interface than for the data interface.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -201138,7 +201139,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -201148,7 +201150,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple AXI master. Simple means: It does not support any unaligned reads/writes and it does not do any width conversions.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -201181,7 +201183,8 @@
     ],
     "provides_packages": [
       "olo_axi_pkg_protocol"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -201191,7 +201194,7 @@
       "4.4.1"
     ],
     "description": "This entity implements multiple pipeline stages for an axi4 interface.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -201764,7 +201767,8 @@
           "width": "UserWidth_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -201774,7 +201778,7 @@
       "4.4.1"
     ],
     "description": "Open Logic shared base packages (olo_base_pkg_math/logic/array/string/attribute) — extracted by RTL-P3.738 so consumers depend on them once via package_deps.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202135,7 +202139,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202145,7 +202150,7 @@
       "4.4.1"
     ],
     "description": "This entity implements an efficient priority arbiter. The highest index of the input has priority.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202174,7 +202179,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202184,7 +202190,7 @@
       "4.4.1"
     ],
     "description": "This entity implements an efficient round-robin arbiter.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202213,7 +202219,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202223,7 +202230,7 @@
       "4.4.1"
     ],
     "description": "This entity implements an efficient weighted round-robin arbiter.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202298,7 +202305,8 @@
           "width": "GrantWidth_g-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202308,7 +202316,7 @@
       "4.4.1"
     ],
     "description": "This components implements a content addressable memory.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202443,7 +202451,8 @@
           "width": "log2ceil(Addresses_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202453,7 +202462,7 @@
       "4.4.1"
     ],
     "description": "Synchronizes parallel data bits across independent clock domains using configurable synchronization stages.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202482,7 +202491,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202492,7 +202502,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic clock crossing that allows passing of data with the commonly used Valid/Ready handshake. The clock crossing is not meant to achieve high-performance but to be simple and safe.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202597,7 +202607,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202607,7 +202618,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a clock crossing between two synchronous clocks where the input clock period is an integer multiple of the output clock period (output clock frequency is an integer multiple of the input clock frequency).",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202712,7 +202723,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202722,7 +202734,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic clock crossing that allows passing pulses from one clock domain to another. The pulse frequency must be significantly lower than then slower clock speed.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202751,7 +202763,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202761,7 +202774,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic clock crossing that allows to clock-cross resets. It does assert reset on the other clock domain immediately and de-asserts the reset synchronously to the corresponding clock.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202790,7 +202803,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202800,7 +202814,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic clock crossing that allows passing single samples of data from one clock domain to another. It only works if sample rates are significantly lower than the clock speed of both domains.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202829,7 +202843,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202839,7 +202854,7 @@
       "4.4.1"
     ],
     "description": "Synchronizes status signals and reset signals across two independent clock domains with configurable synchronization stages.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -202920,7 +202935,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -202930,7 +202946,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a clock crossing between two synchronous clocks where the output clock period is an integer multiple of the input clock period (input clock frequency is an integer multiple of the output clock frequency).",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203035,7 +203051,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203045,7 +203062,7 @@
       "4.4.1"
     ],
     "description": "Description: A CRC generator based on a linear-feedback shifter register. Can be used to generate CRCs to add on TX side or to calculate CRCs to compare to received CRC on RX side.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203074,7 +203091,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203084,7 +203102,7 @@
       "4.4.1"
     ],
     "description": "Description: Append a CRC to AXI4-Stream packets.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203178,7 +203196,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203188,7 +203207,7 @@
       "4.4.1"
     ],
     "description": "Description: Check the CRC appended to AXI4-Stream packets and drop packets with errors.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203287,7 +203306,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203297,7 +203317,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a pipelined first bit decoder. It finds out which is the lowest index of a bit set in the input vecotr.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203324,7 +203344,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203334,7 +203355,7 @@
       "4.4.1"
     ],
     "description": "This is a delay element. It is either emplemented in BRAM or SRL. The output is always a fabric register for improved timing.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203360,7 +203381,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203370,7 +203392,7 @@
       "4.4.1"
     ],
     "description": "This is a delay element. It is either implemented in BRAM & SRL. The output is always a fabric register for improved timing. The delay is settable by a input and not fixed as the olo_base_delay.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203437,7 +203459,8 @@
           "width": "(Width_g - 1) downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203447,7 +203470,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a dynamic shift implemented in multiple stages in order to achieve good timing.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203476,7 +203499,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203486,7 +203510,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic asynchronous FIFO. The clocks can be fully asynchronous (unrelated). It  has optional level- and almost-full/empty ports.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203652,7 +203676,8 @@
           "width": "log2ceil(Depth_g+1)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203662,7 +203687,7 @@
       "4.4.1"
     ],
     "description": "This is a synchronous packet FIFO. In contrast to a normal FIFO, it allows",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203691,7 +203716,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203701,7 +203727,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic synchronous FIFO. It  has optional level- and almost-full/empty ports.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203732,7 +203758,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203742,7 +203769,7 @@
       "4.4.1"
     ],
     "description": "Implements full flow-control handling (including Ready/backpressure) for processing entities that do not support flow-control natively.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203845,7 +203872,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203855,7 +203883,7 @@
       "4.4.1"
     ],
     "description": "This module implements a latency compensation for signals that bypass some processing logic.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203946,7 +203974,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203956,7 +203985,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a pipelinestage with handshaking (AXI-S Ready/Valild). The pipeline stage ensures all signals are registered in both directions (including Ready).",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -203982,7 +204011,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -203992,7 +204022,7 @@
       "4.4.1"
     ],
     "description": "Description: A generic pseudo random binary sequence based on a linear-feedback shifter register.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204070,7 +204100,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204080,7 +204111,7 @@
       "4.4.1"
     ],
     "description": "This is a pure VHDL and vendor indpendent simple dual port RAM with optional byte enables.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204110,7 +204141,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204120,7 +204152,7 @@
       "4.4.1"
     ],
     "description": "This is a pure VHDL and vendor indpendent true single-port RAM with optional byte-enables.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204190,7 +204222,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204200,7 +204233,7 @@
       "4.4.1"
     ],
     "description": "This is a pure VHDL and vendor indpendent true dual port RAM with optional byte enables.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008-relaxed",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204306,7 +204339,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204316,7 +204350,7 @@
       "4.4.1"
     ],
     "description": "This component limits the rate of AXI4-Stream style handshaked interfaces to a specified maximum data rate. It can be used to avoid overloading downstream components.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204407,7 +204441,8 @@
           "width": "log2ceil(MaxSamples_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204417,7 +204452,7 @@
       "4.4.1"
     ],
     "description": "This is a reset generator. It generates a pulse of the specified duration after FPGA configuration. The reset output is High-Active according to the Open-Logic definitions.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204466,7 +204501,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204476,7 +204512,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic strobe divider. It forwards only every Nth single cycle pulse to the output.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204544,7 +204580,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204554,7 +204591,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic strobe generator. It produces pulses with a duration of one clock cycle at a given frequency.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204581,7 +204618,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204591,7 +204629,7 @@
       "4.4.1"
     ],
     "description": "This is a very basic mux for Time Division Multiplxed data input",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204677,7 +204715,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204687,7 +204726,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple data-width conversion between arbitrary input and output widths.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204792,7 +204831,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204802,7 +204842,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple data-width conversion. The output width must be an integer multiple of the input width (Wo = n*Wi).",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204831,7 +204871,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204841,7 +204882,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple data-width conversion. The input width must be an integer multiple of the output width (Wi = n*Wo)",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204870,7 +204911,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204880,7 +204922,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_abs function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -204950,7 +204992,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -204960,7 +205003,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_add function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205036,7 +205079,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205046,7 +205090,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_addsub function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205128,7 +205172,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205138,7 +205183,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a binary division of two fixed-point numbers using a non-restoring division algorithm.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205222,7 +205267,8 @@
           "width": "fixFmtWidthFromString(OutFmt_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205232,7 +205278,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a CIC decimator. It supports one or multiple channels. On the input side the channels are received in parallel (allowing one sample per cycle for every channel).",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205330,7 +205376,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205340,7 +205387,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a CIC decimator. It supports one or multiple channels (time-division-multiplexed). The decimation ratio can either be configurable or fixed.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205443,7 +205490,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205453,7 +205501,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_compare function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205529,7 +205577,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205539,7 +205588,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a rotating CORDIC algorithm in either pipelined or serial mode.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205628,7 +205677,8 @@
           "width": "fixFmtWidthFromString(OutFmt_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205638,7 +205688,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a vectoring CORDIC algorithm in either pipelined or serial mode.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205727,7 +205777,8 @@
           "width": "fixFmtWidthFromString(OutAngFmt_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205737,7 +205788,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_from_real function as entity. it does NOT include pipeline stages because real numbers are only used for synthesis/simuation. They do not exist in the hardware.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205777,7 +205828,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205787,7 +205839,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_limit function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205869,7 +205921,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205879,7 +205932,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_mult function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205909,7 +205962,8 @@
     ],
     "provides_packages": [
       "olo_fix_pkg"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205919,7 +205973,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_neg function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -205989,7 +206043,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -205999,7 +206054,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_resize function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206029,7 +206084,8 @@
     ],
     "provides_packages": [
       "olo_fix_pkg"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206039,7 +206095,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_round function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206069,7 +206125,8 @@
     ],
     "provides_packages": [
       "olo_fix_pkg"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206079,7 +206136,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_saturate function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206109,7 +206166,8 @@
     ],
     "provides_packages": [
       "olo_fix_pkg"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206119,7 +206177,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_sub function as entity. Includes pipeline stages and allows usage from Verilog.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206194,7 +206252,8 @@
           "width": "fixFmtWidthFromString(ResultFmt_g) - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206204,7 +206263,7 @@
       "4.4.1"
     ],
     "description": "This entity implements the cl_fix_to_real function as entity. it does NOT include pipeline stages because real numbers are only used for synthesis/simuation. They do not exist in the hardware.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206250,7 +206309,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206260,7 +206320,7 @@
       "4.4.1"
     ],
     "description": "This entity measures the frequency of a clock under the assumption that the frequency of the main-clock (Clk) is exactly correct.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206324,7 +206384,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206334,7 +206395,7 @@
       "4.4.1"
     ],
     "description": "This is a debouncer for button and switch inputs. It contains a double stage synchronizer to synchronize those inputs to the clock.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206390,7 +206451,8 @@
           "width": "Width_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206400,7 +206462,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple I2C-master (multi master capable)",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206582,7 +206644,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206592,7 +206655,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple SPI-master",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206705,7 +206768,8 @@
           "width": "SlaveCnt_g - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206715,7 +206779,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple SPI-slave",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206852,7 +206916,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206862,7 +206927,7 @@
       "4.4.1"
     ],
     "description": "This is a simple double-stage synchronizer for synchronizing external signals to the internal system clock.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206892,7 +206957,8 @@
         "library": "work",
         "package": "en_cl_fix_private_pkg"
       }
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -206902,7 +206968,7 @@
       "4.4.1"
     ],
     "description": "This entity implements a simple UART.",
-    "license": "",
+    "license": "PSI-HDL-1.0",
     "language": "vhdl-2008",
     "library": "olo",
     "source_url": "https://github.com/open-logic/open-logic.git",
@@ -206999,7 +207065,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
