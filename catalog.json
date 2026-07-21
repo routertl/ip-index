@@ -7503,7 +7503,8 @@
       "udp_mux",
       "xgmii_deinterleave",
       "xgmii_interleave"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -7574,7 +7575,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -7708,7 +7710,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -7814,7 +7817,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -7920,7 +7924,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8026,7 +8031,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8125,7 +8131,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8260,7 +8267,8 @@
           "width": "[DATA_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8330,7 +8338,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8400,7 +8409,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8469,7 +8479,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8538,7 +8549,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8607,7 +8619,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8677,7 +8690,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8748,7 +8762,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8827,7 +8842,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8906,7 +8922,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -8985,7 +9002,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9064,7 +9082,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9143,7 +9162,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9222,7 +9242,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9503,7 +9524,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9582,7 +9604,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9661,7 +9684,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9740,7 +9764,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9819,7 +9844,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9888,7 +9914,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -9958,7 +9985,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10031,7 +10059,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10102,7 +10131,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10194,7 +10224,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10264,7 +10295,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10333,7 +10365,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10431,7 +10464,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10503,7 +10537,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10615,7 +10650,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10844,7 +10880,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -10979,7 +11016,8 @@
           "width": "[3:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -12582,7 +12620,8 @@
           "width": "[((NUM_OF_LANES* 1)-1):0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -12811,7 +12850,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -12881,7 +12921,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -12951,7 +12992,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -13254,7 +13296,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -13326,7 +13369,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -13398,7 +13442,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -13707,7 +13752,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14148,7 +14194,8 @@
           "width": "[DW:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14221,7 +14268,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14294,7 +14342,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14366,7 +14415,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14442,7 +14492,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -14823,7 +14874,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -15054,7 +15106,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -15423,7 +15476,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -15496,7 +15550,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -15569,7 +15624,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -16028,7 +16084,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -16439,7 +16496,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -16844,7 +16902,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17153,7 +17212,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17225,7 +17285,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17297,7 +17358,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17368,7 +17430,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17647,7 +17710,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17926,7 +17990,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -17998,7 +18063,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -18069,7 +18135,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -18141,7 +18208,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -18726,7 +18794,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -18887,7 +18956,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19054,7 +19124,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19126,7 +19197,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19202,7 +19274,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19463,7 +19536,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19724,7 +19798,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19798,7 +19873,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19873,7 +19949,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -19948,7 +20025,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20020,7 +20098,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20094,7 +20173,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20169,7 +20249,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20442,7 +20523,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20514,7 +20596,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20585,7 +20668,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20657,7 +20741,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -20930,7 +21015,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21002,7 +21088,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21073,7 +21160,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21145,7 +21233,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21430,7 +21519,8 @@
           "width": "[  2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21502,7 +21592,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21573,7 +21664,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21645,7 +21737,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -21930,7 +22023,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22002,7 +22096,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22073,7 +22168,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22145,7 +22241,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22442,7 +22539,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22514,7 +22612,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22585,7 +22684,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22657,7 +22757,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -22936,7 +23037,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23008,7 +23110,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23080,7 +23183,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23151,7 +23255,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23382,7 +23487,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23454,7 +23560,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23526,7 +23633,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23811,7 +23919,8 @@
           "width": "[  2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23883,7 +23992,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -23955,7 +24065,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24026,7 +24137,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24401,7 +24513,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24472,7 +24585,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24546,7 +24660,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24621,7 +24736,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24696,7 +24812,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24770,7 +24887,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -24845,7 +24963,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25142,7 +25261,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25213,7 +25333,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25285,7 +25406,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25612,7 +25734,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25684,7 +25807,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -25755,7 +25879,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26032,7 +26157,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26108,7 +26234,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26185,7 +26312,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26498,7 +26626,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26575,7 +26704,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -26980,7 +27110,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -27055,7 +27186,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -27130,7 +27262,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -27202,7 +27335,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28021,7 +28155,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28093,7 +28228,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28164,7 +28300,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28238,7 +28375,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28313,7 +28451,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28390,7 +28529,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28462,7 +28602,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28536,7 +28677,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -28611,7 +28753,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -35178,7 +35321,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -35403,7 +35547,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -35707,7 +35852,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -35944,7 +36090,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36281,7 +36428,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36357,7 +36505,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36434,7 +36583,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36827,7 +36977,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36900,7 +37051,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -36972,7 +37124,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -37044,7 +37197,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38211,7 +38365,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38284,7 +38439,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38359,7 +38515,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38431,7 +38588,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38504,7 +38662,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38577,7 +38736,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38650,7 +38810,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38722,7 +38883,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -38948,7 +39110,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -39314,7 +39477,8 @@
           "width": "[  2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -39389,7 +39553,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -39611,7 +39776,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40004,7 +40170,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40077,7 +40244,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40329,7 +40497,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40404,7 +40573,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40770,7 +40940,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -40845,7 +41016,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -41115,7 +41287,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -41527,7 +41700,8 @@
           "width": "2 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -41735,7 +41909,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -42179,7 +42354,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -42581,7 +42757,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -42825,7 +43002,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -42898,7 +43076,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -43219,7 +43398,8 @@
           "width": "[15:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -43292,7 +43472,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -43733,7 +43914,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44006,7 +44188,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44078,7 +44261,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44149,7 +44333,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44415,7 +44600,8 @@
           "width": "[ 2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44492,7 +44678,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44568,7 +44755,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44782,7 +44970,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -44855,7 +45044,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -45174,7 +45364,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -45250,7 +45441,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -45681,7 +45873,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -45924,7 +46117,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -46239,7 +46433,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -46548,7 +46743,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -46963,7 +47159,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47130,7 +47327,8 @@
           "width": "FIFO_DWIDTH-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47285,7 +47483,8 @@
           "width": "FIFO_DWIDTH-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47504,7 +47703,8 @@
           "width": "[ROM_ADDR_BITS-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47744,7 +47944,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47819,7 +48020,8 @@
     ],
     "provides_packages": [
       "axi_tdd_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47894,7 +48096,8 @@
     ],
     "provides_packages": [
       "axi_tdd_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -47969,7 +48172,8 @@
     ],
     "provides_packages": [
       "axi_tdd_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48200,7 +48404,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48271,7 +48476,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48340,7 +48546,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48567,7 +48774,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48746,7 +48954,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -48867,7 +49076,8 @@
           "width": "[63:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -50386,7 +50596,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -50498,7 +50709,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -50610,7 +50822,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -50679,7 +50892,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51118,7 +51332,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51188,7 +51403,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51258,7 +51474,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51330,7 +51547,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51402,7 +51620,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51474,7 +51693,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51606,7 +51826,8 @@
           "width": "FIFO_DWIDTH-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51675,7 +51896,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -51744,7 +51966,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -52489,7 +52712,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -53228,7 +53452,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -53829,7 +54054,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -54430,7 +54656,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -54553,7 +54780,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -54701,7 +54929,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -54813,7 +55042,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -54932,7 +55162,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55005,7 +55236,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55077,7 +55309,8 @@
     ],
     "provides_packages": [
       "hsci_master_regs_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55149,7 +55382,8 @@
     ],
     "provides_packages": [
       "hsci_master_regs_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55221,7 +55455,8 @@
     ],
     "provides_packages": [
       "hsci_master_regs_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55290,7 +55525,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55362,7 +55598,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55557,7 +55794,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55690,7 +55928,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -55865,7 +56104,8 @@
           "width": "0 to 255"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56000,7 +56240,8 @@
           "width": "C_SLOT_WIDTH-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56135,7 +56376,8 @@
           "width": "C_SLOT_WIDTH-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56206,7 +56448,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56274,7 +56517,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56504,7 +56748,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56574,7 +56819,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -56937,7 +57183,8 @@
           "width": "[3:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57004,7 +57251,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57074,7 +57322,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57141,7 +57390,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57211,7 +57461,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57279,7 +57530,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57407,7 +57659,8 @@
           "width": "[2:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57613,7 +57866,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57795,7 +58049,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -57895,7 +58150,8 @@
           "width": "[NUM_OF_LANES-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58312,7 +58568,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58385,7 +58642,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58457,7 +58715,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58530,7 +58789,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58703,7 +58963,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58828,7 +59089,8 @@
           "width": "[NUM_LANES*DATA_PATH_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -58935,7 +59197,8 @@
           "width": "[NUM_LANES*(DATA_PATH_WIDTH*10 + IFC_TYPE*40)-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59292,7 +59555,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59366,7 +59630,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59438,7 +59703,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59510,7 +59776,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59583,7 +59850,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59780,7 +60048,8 @@
           "width": "[NUM_LANES*DATA_PATH_WIDTH*8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59849,7 +60118,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59919,7 +60189,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -59990,7 +60261,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60062,7 +60334,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60131,7 +60404,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60202,7 +60476,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60385,7 +60660,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60520,7 +60796,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -60632,7 +60909,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -62722,7 +63000,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -62791,7 +63070,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -62860,7 +63140,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -62929,7 +63210,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63128,7 +63410,8 @@
           "width": "7 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63550,7 +63833,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63621,7 +63905,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63690,7 +63975,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63759,7 +64045,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63828,7 +64115,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -63980,7 +64268,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -64107,7 +64396,8 @@
           "width": "[63:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -64310,7 +64600,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -64621,7 +64912,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -64896,7 +65188,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -64968,7 +65261,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65040,7 +65334,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65112,7 +65407,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65183,7 +65479,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65254,7 +65551,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65348,7 +65646,8 @@
           "width": "[ROM_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65492,7 +65791,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -65931,7 +66231,8 @@
           "width": "[ 7:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -66496,7 +66797,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -66963,7 +67265,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67066,7 +67369,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67135,7 +67439,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67207,7 +67512,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67279,7 +67585,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67347,7 +67654,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67419,7 +67727,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67491,7 +67800,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67560,7 +67870,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67631,7 +67942,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67702,7 +68014,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67852,7 +68165,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -67921,7 +68235,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -68060,7 +68375,8 @@
           "width": "[ 3:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82161,7 +82477,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82231,7 +82548,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82305,7 +82623,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82381,7 +82700,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82456,7 +82776,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82586,7 +82907,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82728,7 +83050,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82855,7 +83178,8 @@
           "width": "[(CHANNEL_DATA_WIDTH-1):0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -82946,7 +83270,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -83835,7 +84160,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -83904,7 +84230,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84061,7 +84388,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84131,7 +84459,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84228,7 +84557,8 @@
           "width": "[DATA_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84484,7 +84814,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84599,7 +84930,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84722,7 +85054,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -84850,7 +85183,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -85073,7 +85407,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -85494,7 +85829,8 @@
           "width": "[NUM_M-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -85645,7 +85981,8 @@
           "width": "C_WIDTH - 1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -85850,7 +86187,8 @@
           "width": "[15:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -86029,7 +86367,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -86114,7 +86453,8 @@
           "width": "[NUM_OF_SAMPLES*OUT_BITS_PER_SAMPLE-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -86607,7 +86947,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -86763,7 +87104,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -86875,7 +87217,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -87764,7 +88107,8 @@
           "width": "[2**$clog2(NUM_OF_CHANNELS)*SAMPLE_DATA_WIDTH*SAMPLES_PER_CHANNEL-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -87833,7 +88177,8 @@
         "library": "work",
         "package": "pl330_dma_fifo"
       }
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -87993,7 +88338,8 @@
           "width": "[DATA_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "analog-devices",
@@ -88390,7 +88736,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "asicguy",
@@ -90102,7 +90449,8 @@
       "ram_tag",
       "sm_ref",
       "sv_log2"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "catalyst-neuromorphic",
@@ -90751,7 +91099,8 @@
       "multi_chip_router",
       "neuromorphic_top",
       "rv32im_cluster"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "ctu-fee",
@@ -91159,7 +91508,8 @@
       "majority_decoder_3",
       "memory_bus_template",
       "shift_reg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "enclustra",
@@ -91245,7 +91595,8 @@
           "width": "cl_fix_width(out_fmt_g)-1 downto 0"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "enclustra",
@@ -91275,7 +91626,8 @@
     "provides_packages": [
       "en_cl_fix_pkg",
       "en_cl_fix_private_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "enclustra",
@@ -91305,7 +91657,8 @@
     "provides_packages": [
       "en_cl_fix_pkg",
       "en_cl_fix_private_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "fpganinja",
@@ -91551,7 +91904,8 @@
       "cndm_lite_pcie_us",
       "cndm_micro_pcie_us",
       "cndm_proto_pcie_us"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -91632,7 +91986,8 @@
       "pyrite_pcie_us_vpd_qspi",
       "pyrite_pcie_us_vsec_bpi",
       "pyrite_pcie_us_vsec_qspi"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -92679,7 +93034,8 @@
       "taxi_axil_ram",
       "taxi_axil_register",
       "taxi_axil_tie"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -93375,7 +93731,8 @@
       "taxi_axis_pipeline_register",
       "taxi_axis_switch",
       "taxi_axis_tie"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -93738,7 +94095,8 @@
       "taxi_dma_psdpram",
       "taxi_dma_psdpram_async",
       "taxi_dma_ram_demux"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94108,7 +94466,8 @@
       "taxi_eth_mac_mii_fifo",
       "taxi_eth_mac_phy_10g_fifo",
       "taxi_mdio_master"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94324,7 +94683,8 @@
       "taxi_i2c_single_reg",
       "taxi_i2c_slave_apb_master",
       "taxi_i2c_slave_axil_master"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94666,7 +95026,8 @@
       "taxi_pcie_us_msi",
       "taxi_pcie_us_vpd",
       "taxi_pcie_us_vsec_apb"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94828,7 +95189,8 @@
       "taxi_ptp_td_phc_apb",
       "taxi_ptp_td_phc_axil",
       "taxi_ptp_td_rel2tod"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94899,7 +95261,8 @@
       "taxi_ssio_ddr_in_diff",
       "taxi_ssio_ddr_out_diff",
       "taxi_ssio_sdr_out_diff"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -94956,7 +95319,8 @@
     },
     "top_modules": [
       "taxi_uart"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -95454,7 +95818,8 @@
       "taxi_stats_counter",
       "taxi_stats_strings_full",
       "taxi_sync_reset"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -95691,7 +96056,8 @@
       "taxi_xfcp_mod_axi",
       "taxi_xfcp_mod_i2c_master",
       "taxi_xfcp_mod_stats"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "fpganinja",
@@ -95874,7 +96240,8 @@
       "zircon_ip_tx_buffer",
       "zircon_ip_tx_egress",
       "zircon_ip_tx_ingress"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "lxp32",
@@ -96116,7 +96483,8 @@
     "top_modules": [
       "lxp32c_top",
       "lxp32u_top"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "neorv32",
@@ -97847,7 +98215,8 @@
       "neorv32_trng",
       "neorv32_verilog_wrapper",
       "neorv32_vivado_ip"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "ohwr",
@@ -98191,7 +98560,8 @@
       "eb_master_slave_wrapper",
       "eb_slave_core",
       "ez_usb"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "ohwr",
@@ -200563,7 +200933,8 @@
       "xwb_xc7_fw_update",
       "xwb_xil_multiboot",
       "xwb_xilinx_fpga_loader"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "open-logic",
@@ -207233,7 +207604,8 @@
     },
     "top_modules": [
       "ge_1000baseX_test"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -208875,7 +209247,8 @@
       "mul8x8",
       "regblock",
       "shift8"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -214040,7 +214413,8 @@
       "rom97",
       "rom98",
       "rom99"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -214090,7 +214464,8 @@
     },
     "top_modules": [
       "vedic8x8"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -214194,7 +214569,8 @@
     "top_modules": [
       "rom",
       "test"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -214952,7 +215328,8 @@
       "dbg_comm_vpi",
       "xilinx_internal_jtag",
       "xsv_fpga_top"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -215449,7 +215826,8 @@
       "altor32_lite",
       "cpu_if",
       "soc"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -215874,7 +216252,8 @@
       "xs6_sram_2048x32_byte_en",
       "xs6_sram_256x32_byte_en",
       "xs6_sram_512x128_byte_en"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -223370,7 +223749,8 @@
       "memory_registers",
       "microcode_branch",
       "registers"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -223496,7 +223876,8 @@
     },
     "top_modules": [
       "aes_ip"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -223680,7 +224061,8 @@
       "aes_fsm_decrypt",
       "aes_fsm_encrypt",
       "avs_AES"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -224326,7 +224708,8 @@
       "bilinearDemosaic",
       "ramDualPort",
       "ramFifo"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -224576,7 +224959,8 @@
     "top_modules": [
       "bcd_to_binary",
       "binary_to_bcd"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -225268,7 +225652,8 @@
       "debouncer",
       "oc_fifo_basic",
       "random_ff"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -225358,7 +225743,8 @@
     "top_modules": [
       "cdc_ufifo",
       "gray2bin"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -225494,7 +225880,8 @@
     },
     "top_modules": [
       "cfi_ctrl"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226474,7 +226861,8 @@
       "wb_timer_8",
       "wb_uart",
       "wb_uart_8"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226592,7 +226980,8 @@
     },
     "top_modules": [
       "r65c02_tc"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226663,7 +227052,8 @@
     },
     "top_modules": [
       "des_loop"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226734,7 +227124,8 @@
     },
     "top_modules": [
       "des_loop"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226817,7 +227208,8 @@
     },
     "top_modules": [
       "des_loop"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226900,7 +227292,8 @@
     },
     "top_modules": [
       "des_loop"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -226965,7 +227358,8 @@
     },
     "top_modules": [
       "dpll"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -229664,7 +230058,8 @@
       "func9",
       "point_add",
       "point_scalar_mult"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -230381,7 +230776,8 @@
     "top_modules": [
       "MAC_top",
       "Reg_int"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -230768,7 +231164,8 @@
     "top_modules": [
       "eth_cop",
       "eth_top"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -230841,7 +231238,8 @@
     },
     "top_modules": [
       "EdgeDetection"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -231167,7 +231565,8 @@
       "G729A_CODEC_SDP_SYN",
       "G729A_CODEC_SELFTEST",
       "G729_ASIP_RAM_1RW1R"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -231539,7 +231938,8 @@
       "gcpad_full",
       "gcpad_mod",
       "snespad"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -231586,7 +231986,8 @@
     },
     "top_modules": [
       "carry_lookahead_adder"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -231662,7 +232063,8 @@
     },
     "top_modules": [
       "gng"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -232129,7 +232531,8 @@
       "ha1588_avl",
       "ha1588_axi",
       "ha1588_wb"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -232566,7 +232969,8 @@
       "rx_i2s_tops",
       "tx_i2s_topm",
       "tx_i2s_tops"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -232839,7 +233243,8 @@
       "iicmb_m_av",
       "iicmb_m_sq",
       "iicmb_m_wb"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -232940,7 +233345,8 @@
     },
     "top_modules": [
       "jpeg_top"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -233024,7 +233430,8 @@
     },
     "top_modules": [
       "LinkRunCCA"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -245768,7 +246175,8 @@
       "SP_FPU",
       "WRPORT",
       "WR_ALIGNER"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -245932,7 +246340,8 @@
       "minimips",
       "ram",
       "rom"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -248106,7 +248515,8 @@
       "mux2",
       "tc_mi_to_st",
       "tc_si_to_mt"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -248325,7 +248735,8 @@
       "PLL_100MHz_to_66MHz_133MHz",
       "PLL_100MHz_to_66MHz_133MHz_266MHz",
       "Top_Tester"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -249182,7 +249593,8 @@
       "reference_data3",
       "reference_macroblock_memory64",
       "reference_memory64_remap"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -249310,7 +249722,8 @@
     },
     "top_modules": [
       "nand_avalon"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -249742,7 +250155,8 @@
       "RegSelect",
       "Z80Reg",
       "daa"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -249831,7 +250245,8 @@
     },
     "top_modules": [
       "nlprg8"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -253241,7 +253656,8 @@
       "func8",
       "second_part",
       "tate_pairing"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -253816,7 +254232,8 @@
     },
     "top_modules": [
       "pci_bridge32"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -254211,7 +254628,8 @@
       "syncl",
       "syncv",
       "syncv2h"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -254312,7 +254730,8 @@
     },
     "top_modules": [
       "ps2_host"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -254900,7 +255319,8 @@
       "sqrt32",
       "sqrtdiv",
       "unrm1"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -255019,7 +255439,8 @@
     },
     "top_modules": [
       "RS_dec"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -255774,7 +256195,8 @@
       "mux2_to_1",
       "register5_wl",
       "register5_wlh"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -315446,7 +315868,8 @@
       "zzpar8_lv",
       "zzpenc64",
       "zzpenc64_lv"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -322820,7 +323243,8 @@
       "OREG",
       "PC",
       "SRAM"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -323527,7 +323951,8 @@
       "generic_dpram",
       "sdc_controller",
       "xilinx_ram_dp"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -325929,7 +326354,8 @@
       "sd_fifo",
       "sdc_controller",
       "versatile_fifo_async_cmp"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -326231,7 +326657,8 @@
     "top_modules": [
       "sdrc_top",
       "sync_fifo"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -326328,7 +326755,8 @@
     },
     "top_modules": [
       "pwm_reader"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -326478,7 +326906,8 @@
     },
     "top_modules": [
       "gv_sha256"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -326592,7 +327021,8 @@
       "keccak",
       "rconst2in1",
       "round2in1"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -326770,7 +327200,8 @@
       "sha1",
       "sha256",
       "sha512"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -327037,7 +327468,8 @@
     "top_modules": [
       "spwamba",
       "streamtest"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -345264,7 +345696,8 @@
       "ucb_flow_jbi",
       "ucb_flow_spi",
       "ucb_noflow"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -345468,7 +345901,8 @@
       "srl_fifo_16",
       "srl_fifo_32",
       "srl_fifo_64"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -345857,7 +346291,8 @@
       "STORM_SoC_basic",
       "ps2_wb",
       "synchroniser"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -345936,7 +346371,8 @@
     },
     "top_modules": [
       "fifo"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -346201,7 +346637,8 @@
       "aes",
       "aes192",
       "wb_aes_controller"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -346858,7 +347295,8 @@
       "t8050_wb",
       "t8243",
       "t8243_sync_notri"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -348972,7 +349410,8 @@
       "UpCounter_16E",
       "UpCounter_3",
       "UpCounter_32"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -349666,7 +350105,8 @@
       "one_round",
       "table_lookup",
       "xS"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -350426,7 +350866,8 @@
       "v1",
       "v2",
       "v3"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -350720,7 +351161,8 @@
       "secant_lut",
       "sine_lut",
       "tangent_lut"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -350845,7 +351287,8 @@
     },
     "top_modules": [
       "usb_phy"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -352018,7 +352461,8 @@
       "usbHostSlaveCyc2Wrap",
       "usbSlaveCyc2Wrap",
       "usbSlaveCyc2Wrap_usb1t11"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -352569,7 +353013,8 @@
       "vfifo_dual_port_ram_",
       "vfifo_dual_port_ram_sc_dw",
       "vfifo_dual_port_ram_sc_sw"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -354359,7 +354804,8 @@
       "wb_host",
       "xilinx_ram_dp",
       "xilinx_ram_sp"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -355221,7 +355667,8 @@
       "ramDualPort",
       "ramFifo",
       "streamScaler"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -355372,7 +355819,8 @@
     },
     "top_modules": [
       "dec_viterbi"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -355470,7 +355918,8 @@
     },
     "top_modules": [
       "vit_top"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -355612,7 +356061,8 @@
     },
     "top_modules": [
       "warp"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -355741,7 +356191,8 @@
     },
     "top_modules": [
       "wb_flash"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -356302,7 +356753,8 @@
       "wb_lpc_host",
       "wb_lpc_periph",
       "wb_regfile"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -356431,7 +356883,8 @@
     },
     "top_modules": [
       "wb_mcs51"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -356715,7 +357168,8 @@
     "top_modules": [
       "asram_if",
       "async_mem_if"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -356822,7 +357276,8 @@
     },
     "top_modules": [
       "wbfmtxhack"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -357068,7 +357523,8 @@
     },
     "top_modules": [
       "fm_3d_core"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -357137,7 +357593,8 @@
     },
     "top_modules": [
       "bnet_concentrator"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "opencores",
@@ -361153,7 +361610,8 @@
       "xgate_risc",
       "xgate_tdo_mux",
       "xgate_top"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -361399,7 +361857,8 @@
     },
     "top_modules": [
       "xge_mac"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "opencores",
@@ -361473,7 +361932,8 @@
     },
     "top_modules": [
       "xtea"
-    ]
+    ],
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "opencores",
@@ -361580,7 +362040,8 @@
     },
     "top_modules": [
       "cordic_iterative_int"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "openhwgroup",
@@ -361817,7 +362278,8 @@
     },
     "top_modules": [
       "cv32e40p_top"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "openhwgroup",
@@ -362234,7 +362696,8 @@
     "top_modules": [
       "cv32e40s_core",
       "cv32e40s_popcnt"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "openhwgroup",
@@ -362597,7 +363060,8 @@
     "top_modules": [
       "cv32e40x_core",
       "cv32e40x_popcnt"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "openhwgroup",
@@ -364524,7 +364988,8 @@
       "miss_handler",
       "riscv_peripherals",
       "tc_sram_wrapper_256_64_00000008_00000001_00000001_none_0"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "openhwgroup",
@@ -364872,7 +365337,8 @@
     "top_modules": [
       "cve2_branch_predict",
       "cve2_top_tracing"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "openrisc",
@@ -365205,7 +365671,8 @@
     },
     "top_modules": [
       "mor1kx"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "pulp-platform",
@@ -365285,7 +365752,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365354,7 +365822,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365382,7 +365851,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365440,7 +365910,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365580,7 +366051,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365608,7 +366080,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365637,7 +366110,8 @@
     "desc_source": "ports",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365792,7 +366266,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -365946,7 +366421,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366086,7 +366562,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366228,7 +366705,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366298,7 +366776,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366329,7 +366808,8 @@
     "desc_source": "ports",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366480,7 +366960,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366552,7 +367033,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366583,7 +367065,8 @@
     "desc_source": "ports",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366734,7 +367217,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -366820,7 +367304,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367114,7 +367599,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367141,7 +367627,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367204,7 +367691,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367259,7 +367747,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367316,7 +367805,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367344,7 +367834,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367420,7 +367911,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367449,7 +367941,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367504,7 +367997,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367561,7 +368055,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367632,7 +368127,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367705,7 +368201,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367736,7 +368233,8 @@
     ],
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367767,7 +368265,8 @@
     ],
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367795,7 +368294,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -367870,7 +368370,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368001,7 +368502,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368134,7 +368636,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368211,7 +368714,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368326,7 +368830,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368354,7 +368859,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368496,7 +369002,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368637,7 +369144,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368665,7 +369173,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368753,7 +369262,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368851,7 +369361,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -368951,7 +369462,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369031,7 +369543,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369110,7 +369623,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369190,7 +369704,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369271,7 +369786,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369339,7 +369855,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369409,7 +369926,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369454,7 +369972,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369556,7 +370075,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369709,7 +370229,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369783,7 +370304,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -369936,7 +370458,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370001,7 +370524,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370031,7 +370555,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370115,7 +370640,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370221,7 +370747,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370329,7 +370856,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370376,7 +370904,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370529,7 +371058,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370684,7 +371214,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370838,7 +371369,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370869,7 +371401,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370899,7 +371432,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -370971,7 +371505,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371063,7 +371598,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371157,7 +371693,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371300,7 +371837,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371445,7 +371983,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371470,7 +372009,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-05-07T16:14:15+02:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371534,7 +372074,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371615,7 +372156,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371698,7 +372240,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371754,7 +372297,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371812,7 +372356,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371879,7 +372424,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371948,7 +372494,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -371976,7 +372523,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372052,7 +372600,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372197,7 +372746,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372253,7 +372803,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372309,7 +372860,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372336,7 +372888,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372399,7 +372952,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372485,7 +373039,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372552,7 +373107,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372580,7 +373136,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372662,7 +373219,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372744,7 +373302,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -372772,7 +373331,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373046,7 +373606,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373073,7 +373634,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373195,7 +373757,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373319,7 +373882,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373453,7 +374017,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373589,7 +374154,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373706,7 +374272,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373828,7 +374395,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373952,7 +374520,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -373979,7 +374548,8 @@
     "desc_source": "ports",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374078,7 +374648,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374106,7 +374677,8 @@
     "desc_source": "preserved",
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374194,7 +374766,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374261,7 +374834,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374330,7 +374904,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374392,7 +374967,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374427,7 +375003,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374561,7 +375138,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374607,7 +375185,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374790,7 +375369,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -374940,7 +375520,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375124,7 +375705,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375274,7 +375856,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375458,7 +376041,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375483,7 +376067,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375639,7 +376224,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375795,7 +376381,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375881,7 +376468,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -375991,7 +376579,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376129,7 +376718,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376240,7 +376830,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376379,7 +376970,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376490,7 +377082,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376629,7 +377222,8 @@
           "width": "[LOG_DEPTH:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376658,7 +377252,8 @@
     "desc_source": "header",
     "provides_packages": [
       "cdc_reset_ctrlr_pkg"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376854,7 +377449,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376878,7 +377474,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -376944,7 +377541,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377106,7 +377704,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377265,7 +377864,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377345,7 +377945,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377368,7 +377969,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377387,7 +377989,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377467,7 +378070,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377541,7 +378145,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377585,7 +378190,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377641,7 +378247,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377703,7 +378310,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377726,7 +378334,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377785,7 +378394,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377844,7 +378454,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377900,7 +378511,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -377993,7 +378605,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378085,7 +378698,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378109,7 +378723,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378159,7 +378774,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378220,7 +378836,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378301,7 +378918,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378389,7 +379007,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378523,7 +379142,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378675,7 +379295,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378750,7 +379371,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378849,7 +379471,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -378916,7 +379539,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379015,7 +379639,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379119,7 +379744,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379390,7 +380016,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379530,7 +380157,8 @@
           "width": "[NumBanks-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379553,7 +380181,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379615,7 +380244,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379677,7 +380307,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379766,7 +380397,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379816,7 +380448,8 @@
           "width": "[ENTRIES-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379863,7 +380496,8 @@
           "width": "[PopcountWidth-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379934,7 +380568,8 @@
           "width": "[$clog2(NUM_REQ)-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379959,7 +380594,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -379988,7 +380624,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380092,7 +380729,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380117,7 +380755,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380188,7 +380827,8 @@
           "width": "[$clog2(NUM_REQ)-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380207,7 +380847,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380275,7 +380916,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380320,7 +380962,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380342,7 +380985,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380413,7 +381057,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380500,7 +381145,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380524,7 +381170,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380592,7 +381239,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380616,7 +381264,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380745,7 +381394,8 @@
     },
     "package_dep_constraints": {
       "pulp-platform/common_cells": "HEAD"
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380847,7 +381497,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -380903,7 +381554,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381008,7 +381660,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381076,7 +381729,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381145,7 +381799,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381304,7 +381959,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381390,7 +382046,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381476,7 +382133,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381574,7 +382232,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381596,7 +382255,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381620,7 +382280,8 @@
     "library_deps": [],
     "created_at": "2026-04-15T23:18:14Z",
     "updated_at": "2026-04-17T14:02:22+00:00",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381694,7 +382355,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "pulp-platform",
@@ -381723,7 +382385,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "permissive"
   },
   {
     "namespace": "routertl-stubs",
@@ -381753,7 +382416,8 @@
     ],
     "top_modules": [
       "wbgenplus_stub_sentinel"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "stnolting",
@@ -382338,7 +383002,8 @@
       "neo430_top_avm",
       "neo430_top_axi4lite",
       "neo430_top_std_logic"
-    ]
+    ],
+    "license_class": "permissive"
   },
   {
     "namespace": "white-rabbit",
@@ -383311,7 +383976,8 @@
       "xwb_fabric_source",
       "xwrf_mux",
       "xwrf_reg"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -383886,7 +384552,8 @@
       "eca_tlu",
       "eca_wb_event",
       "wr_eca"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -384907,7 +385574,8 @@
       "ep_shift_reg",
       "ep_tx_framer",
       "xwr_endpoint"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -385144,7 +385812,8 @@
     "top_modules": [
       "minic_packet_buffer",
       "xwr_mini_nic"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -385298,7 +385967,8 @@
     },
     "top_modules": [
       "xwr_pps_gen"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -385912,7 +386582,8 @@
     },
     "top_modules": [
       "xwr_core"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -386291,7 +386962,8 @@
       "spll_bangbang_pd",
       "spll_period_detect",
       "xwr_softpll_ng"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -386893,7 +387565,8 @@
       "rx_streamer",
       "tx_streamer",
       "xwr_streamers"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -387268,7 +387941,8 @@
       "dec_8b10b_disp",
       "dec_8b10b_lut",
       "wr_tbi_phy"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "white-rabbit",
@@ -387391,7 +388065,8 @@
     },
     "top_modules": [
       "wr_tlu"
-    ]
+    ],
+    "license_class": "weak-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -387482,7 +388157,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -387645,7 +388321,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -388132,7 +388809,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -388153,7 +388831,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -388532,7 +389211,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389031,7 +389711,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389052,7 +389733,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "preserved"
+    "desc_source": "preserved",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389073,7 +389755,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389542,7 +390225,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389699,7 +390383,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -389910,7 +390595,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -390109,7 +390795,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -390326,7 +391013,8 @@
           "width": "[NS*2-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -390441,7 +391129,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -390462,7 +391151,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -390691,7 +391381,8 @@
           "width": "[C_AXI_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -391064,7 +391755,8 @@
           "width": "[2-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -391347,7 +392039,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -391552,7 +392245,8 @@
           "width": "[NS*2-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -391811,7 +392505,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -392082,7 +392777,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -392407,7 +393103,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -392726,7 +393423,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -392747,7 +393445,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -392768,7 +393467,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -393159,7 +393859,8 @@
           "width": "[C_AXI_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -393496,7 +394197,8 @@
           "width": "[C_AXIL_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394025,7 +394727,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394098,7 +394801,8 @@
           "width": "[NM*C_AXIS_DATA_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394501,7 +395205,8 @@
           "width": "[C_AXIL_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394646,7 +395351,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394701,7 +395407,8 @@
           "width": "[C_AXIS_DATA_WIDTH-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -394822,7 +395529,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -395045,7 +395753,8 @@
           "width": "[C_AXI_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -395364,7 +396073,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -395659,7 +396369,8 @@
           "width": "[C_AXIL_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -396002,7 +396713,8 @@
           "width": "[C_AXI_ADDR_WIDTH-ADDRLSB:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -396501,7 +397213,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -396994,7 +397707,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -397015,7 +397729,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -397246,7 +397961,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -397409,7 +398125,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -397716,7 +398433,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -397837,7 +398555,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398006,7 +398725,8 @@
           "width": "[C_AXI_DATA_WIDTH/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398049,7 +398769,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398194,7 +398915,8 @@
           "width": "[(DDRWIDTH-1):0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398321,7 +399043,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398412,7 +399135,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398491,7 +399215,8 @@
           "width": "[7:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398624,7 +399349,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398757,7 +399483,8 @@
           "width": "[WIDE_DW/8-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398968,7 +399695,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -398989,7 +399717,8 @@
     "updated_at": "2026-03-10T13:49:52-04:00",
     "health_tier": "bronze",
     "last_verified_at": "2026-05-05",
-    "desc_source": "ports"
+    "desc_source": "ports",
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399116,7 +399845,8 @@
           "width": "[1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399219,7 +399949,8 @@
           "width": "[31:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399346,7 +400077,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399473,7 +400205,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399600,7 +400333,8 @@
           "width": "[NS-1:0]"
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399745,7 +400479,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399788,7 +400523,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399837,7 +400573,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "zipcpu",
@@ -399880,7 +400617,8 @@
           "width": ""
         }
       ]
-    }
+    },
+    "license_class": "strong-copyleft"
   },
   {
     "namespace": "pulp-platform",
