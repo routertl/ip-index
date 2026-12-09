@@ -427228,6 +427228,37 @@
   },
   {
     "namespace": "routertl",
+    "name": "fft",
+    "latest": "0.3.4",
+    "versions": [
+      "0.3.4"
+    ],
+    "description": "Pipelined streaming FFT/IFFT (radix-2^2 SDF, 256-pt/24-bit, scaled + unscaled builds, xfft v9.1 port-map shim), bit-exact to its fixed-point oracle in the tested configurations.",
+    "license": "MIT",
+    "license_class": "permissive",
+    "language": "vhdl",
+    "library": "rr_fft",
+    "source_url": "https://github.com/djmazure/rr-fft.git",
+    "tags": [],
+    "role": "top",
+    "published_at": "2026-12-09T07:51:19Z",
+    "provenance": "first-party publish (rr pkg publish)",
+    "routertl_compat": {
+      "library": "rr_fft",
+      "files": [
+        "rtl/rr_fft_pkg.vhd",
+        "rtl/rr_fft_sdf_pair.vhd",
+        "rtl/rr_fft_reorder.vhd",
+        "rtl/rr_fft_top.vhd",
+        "rtl/rr_fft_xfft_shim.vhd"
+      ],
+      "library_deps": [],
+      "module_deps": [],
+      "modules_provided": []
+    }
+  },
+  {
+    "namespace": "routertl",
     "name": "rea",
     "latest": "1.2.0",
     "versions": [

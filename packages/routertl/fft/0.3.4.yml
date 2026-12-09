@@ -1,0 +1,24 @@
+namespace: routertl
+name: fft
+version: 0.3.4
+commit_sha: c5c6634acacd209b5d32817d303227524f82ecb3
+published_at: '2026-12-09 07:51:19'
+description: "Pipelined streaming FFT/IFFT (radix-2^2 SDF, 256-pt/24-bit, scaled + unscaled builds, xfft v9.1 port-map shim), bit-exact to its fixed-point oracle in the tested configurations."
+license: MIT
+license_class: permissive
+language: vhdl
+source:
+  url: https://github.com/djmazure/rr-fft.git
+  tag: v0.3.4
+  resolved_commit: c5c6634acacd209b5d32817d303227524f82ecb3
+routertl_compat:
+  library: rr_fft
+  files:
+  - rtl/rr_fft_pkg.vhd
+  - rtl/rr_fft_sdf_pair.vhd
+  - rtl/rr_fft_reorder.vhd
+  - rtl/rr_fft_top.vhd
+  - rtl/rr_fft_xfft_shim.vhd
+  library_deps: []
+  module_deps: []
+  modules_provided: []
