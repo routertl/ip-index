@@ -1,0 +1,91 @@
+name: en_cl_fix
+namespace: enclustra
+version: d2ce1a617bc8
+commit_sha: d2ce1a617bc8ba466244a4e500a6edbeea6dba7a
+published_at: '2026-04-13T08:56:36+02:00'
+description: '*en_cl_fix* is a free, open-source, multi-language fixed-point math
+  library for FPGA and ASIC development.'
+license: MIT
+license_class: permissive
+source:
+  type: git
+  url: https://github.com/enclustra/en_cl_fix.git
+  tag: d2ce1a617bc8ba466244a4e500a6edbeea6dba7a
+  ip_yml_path: .
+  resolved_commit: d2ce1a617bc8ba466244a4e500a6edbeea6dba7a
+routertl_compat:
+  language: vhdl-2008
+  library: en_tb
+  files:
+  - hdl/en_cl_fix_private_pkg.vhd
+  - hdl/en_cl_fix_pkg.vhd
+  - hdl/en_cl_fix_round.vhd
+  - hdl/en_cl_fix_saturate.vhd
+  - hdl/en_cl_fix_resize.vhd
+  modules_provided:
+  - en_cl_fix_resize
+  - en_cl_fix_round
+  - en_cl_fix_saturate
+tags:
+- cl
+- en
+- fix
+- resize
+- round
+- saturate
+role: repo
+top_modules:
+- en_cl_fix_resize
+components:
+- en_cl_fix_round
+- en_cl_fix_saturate
+top_ports:
+  en_cl_fix_resize:
+  - direction: in
+    name: clk
+    type: std_logic
+    width: ''
+  - direction: in
+    name: rst
+    type: std_logic
+    width: ''
+  - direction: in
+    name: in_valid
+    type: std_logic
+    width: ''
+  - direction: in
+    name: in_meta
+    type: std_logic_vector
+    width: meta_width_g-1 downto 0
+  - direction: in
+    name: in_data
+    type: std_logic_vector
+    width: cl_fix_width(in_fmt_g)-1 downto 0
+  - direction: out
+    name: out_valid
+    type: std_logic
+    width: ''
+  - direction: out
+    name: out_meta
+    type: std_logic_vector
+    width: meta_width_g-1 downto 0
+  - direction: out
+    name: out_data
+    type: std_logic_vector
+    width: cl_fix_width(out_fmt_g)-1 downto 0
+total_entities: 3
+desc_source: readme
+provides_packages:
+- en_cl_fix_pkg
+- en_cl_fix_private_pkg
+upstream_evidence:
+  frameworks:
+  - vunit
+  testbench_count: 14
+  runners:
+  - path: lib/en_tb/sim/run.py
+    framework: vunit
+  - path: sim/run.py
+    framework: vunit
+  formal: null
+  ci_config: []

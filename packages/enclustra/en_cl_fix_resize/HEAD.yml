@@ -3,8 +3,7 @@ name: en_cl_fix_resize
 version: HEAD
 commit_sha: d2ce1a617bc8ba466244a4e500a6edbeea6dba7a
 published_at: '2026-04-13T08:56:36+02:00'
-description: Resizes fixed-point data between formats with optional rounding, saturation,
-  and metadata pass-through.
+description: Superseded by enclustra/en_cl_fix
 license: MIT
 license_class: permissive
 language: vhdl-2008
@@ -31,9 +30,6 @@ tags:
 - resize
 role: top
 desc_source: preserved
-provides_packages:
-- en_cl_fix_pkg
-- en_cl_fix_private_pkg
 top_ports:
   en_cl_fix_resize:
   - direction: in

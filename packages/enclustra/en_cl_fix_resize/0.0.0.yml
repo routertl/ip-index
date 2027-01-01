@@ -1,8 +1,7 @@
 namespace: enclustra
 name: en_cl_fix_resize
 version: 0.0.0
-description: Resizes fixed-point data between formats with optional rounding, saturation,
-  and metadata pass-through.
+description: Superseded by enclustra/en_cl_fix
 license: MIT
 license_class: permissive
 language: vhdl-2008

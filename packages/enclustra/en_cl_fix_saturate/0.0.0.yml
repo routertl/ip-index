@@ -1,8 +1,7 @@
 namespace: enclustra
 name: en_cl_fix_saturate
 version: 0.0.0
-description: Converts fixed-point data between formats with optional saturation and
-  pipeline registration.
+description: Superseded by enclustra/en_cl_fix
 license: MIT
 license_class: permissive
 language: vhdl-2008

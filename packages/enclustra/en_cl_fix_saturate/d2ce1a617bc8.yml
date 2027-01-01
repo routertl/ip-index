@@ -3,8 +3,7 @@ name: en_cl_fix_saturate
 version: d2ce1a617bc8
 commit_sha: d2ce1a617bc8ba466244a4e500a6edbeea6dba7a
 published_at: '2026-04-13T08:56:36+02:00'
-description: Converts fixed-point data between formats with optional saturation and
-  pipeline registration.
+description: Superseded by enclustra/en_cl_fix
 license: MIT
 license_class: permissive
 language: vhdl-2008
@@ -28,6 +27,3 @@ tags:
 - saturate
 role: component
 desc_source: preserved
-provides_packages:
-- en_cl_fix_pkg
-- en_cl_fix_private_pkg
